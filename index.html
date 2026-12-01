@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Rashed Islam Rion · Lead Product Designer & Creative Technologist</title>
+    <meta
+      name="description"
+      content="A calm, tactile 3D desert horizon portfolio showcasing digital products, brand design systems, and spatial interfaces by Rashed Islam Rion."
+    />
+    <meta name="theme-color" content="#dfeaf3" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rashedislam.com" />
+    <meta property="og:title" content="Rashed Islam Rion · Lead Product Designer & Creative Technologist" />
+    <meta
+      property="og:description"
+      content="A calm, tactile 3D desert horizon portfolio showcasing digital products, brand design systems, and spatial interfaces."
+    />
+    <meta property="og:image" content="/assets/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://rashedislam.com" />
+    <meta name="twitter:title" content="Rashed Islam Rion · Lead Product Designer & Creative Technologist" />
+    <meta
+      name="twitter:description"
+      content="A calm, tactile 3D desert horizon portfolio showcasing digital products, brand design systems, and spatial interfaces."
+    />
+    <meta name="twitter:image" content="/assets/img/og-image.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+  </head>
+  <body>
+    <!-- Accessibility Skip Link -->
+    <a href="#project-list" class="skip-to-content-link" id="skip-to-content-link">
+      Skip to project list
+    </a>
+
+    <div id="app">
+      <!-- Fullscreen WebGL Canvas -->
+      <canvas id="webgl-canvas" aria-label="Interactive 3D desert scene canvas" tabindex="0"></canvas>
+
+      <!-- Atmospheric Overlays -->
+      <div class="vignette-overlay" aria-hidden="true"></div>
+      <div class="grain-overlay" aria-hidden="true"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
